@@ -2,7 +2,7 @@
 
 A curated and updateable repository for research on **multi-agent communication, collaboration, robustness, and evolution**, focused on LLM-based multi-agent systems and long-tail task assistants.
 
-- Papers: **108**
+- Papers: **109**
 - GitHub projects and systems: **79**
 - Technical docs, blogs, and field reports: **47**
 - Non-GitHub project/reference rows: **4**
@@ -71,7 +71,7 @@ This repository is intentionally narrower than generic agent-framework lists. It
 | Papers | Role-Playing, Agent Society & Simulation | 4 |
 | Papers | Software Engineering Multi-Agent Collaboration | 9 |
 | Papers | Robustness & Reliability | 7 |
-| Papers | Evolution & Optimization | 16 |
+| Papers | Evolution & Optimization | 17 |
 | Papers | Evaluation & Benchmarks | 8 |
 | Papers | Surveys & Taxonomies | 4 |
 | GitHub projects | Frameworks & Runtimes | 26 |
@@ -95,7 +95,7 @@ This repository is intentionally narrower than generic agent-framework lists. It
 
 | Primary source | Papers |
 | --- | ---: |
-| arxiv | 67 |
+| arxiv | 68 |
 | openreview | 16 |
 | acl | 10 |
 | neurips | 4 |
@@ -325,6 +325,7 @@ This repository is intentionally narrower than generic agent-framework lists. It
 | [Evolutionary Generation of Multi-Agent Systems](https://arxiv.org/abs/2602.06511) | 2026 | arxiv | core | evomas, configuration-space, evolutionary-generation | 对工程落地尤其重要，因为配置空间进化比任意代码进化更可控。 |
 | [Evolve as a Team: Collaborative Self-Evolution for LLM-based Multi-Agent Systems](https://arxiv.org/abs/2605.29790) | 2026 | arxiv | core | team-evolution, collaborative-self-evolution, post-task-communication | 最贴合“多 agent 之间互相影响的复杂反馈链路”的研究问题。 |
 | [Swarm Skills: A Portable, Self-Evolving Multi-Agent System Specification](https://arxiv.org/abs/2605.10052) | 2026 | arxiv | core | swarm-skills, portable-specification, self-evolving | 对“通用协作框架、可迁移到其他智能体产品线”非常贴合。 |
+| [Who Remembers What? Multi-Granularity Memory Extraction for Multi-User, Multi-Agent Interaction](https://arxiv.org/abs/2611.10439) | 2026 | arxiv | important | mixua, shared-memory, experience-sharing, multi-user, privacy | 把经验共享扩展到多用户、多 agent 场景，可为团队级经验沉淀补充“哪条经验该让谁看到”的作用域划分与隐私边界设计。 |
 
 ### Evaluation & Benchmarks
 

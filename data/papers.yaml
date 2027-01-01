@@ -1087,6 +1087,20 @@ papers:
   summary_zh: 将多智能体协作协议封装成可迁移、可自进化的 Swarm Skill。
   relevance_zh: 对“通用协作框架、可迁移到其他智能体产品线”非常贴合。
   status: core
+- title: Who Remembers What? Multi-Granularity Memory Extraction for Multi-User, Multi-Agent Interaction
+  year: 2026
+  category: Evolution & Optimization
+  url: https://arxiv.org/abs/2611.10439
+  source_type: arxiv
+  tags:
+  - mixua
+  - shared-memory
+  - experience-sharing
+  - multi-user
+  - privacy
+  summary_zh: 提出 MixUA，从相互独立的用户-agent 轨迹中提炼经验，并按受益对象和可披露范围分配到用户-agent 对、用户、agent 或全局作用域；同时给出 CrossLearnBench 基准。
+  relevance_zh: 把经验共享扩展到多用户、多 agent 场景，可为团队级经验沉淀补充“哪条经验该让谁看到”的作用域划分与隐私边界设计。
+  status: important
 - title: 'Reflexion: Language Agents with Verbal Reinforcement Learning'
   year: 2023
   category: Evolution & Optimization

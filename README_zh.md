@@ -2,7 +2,7 @@
 
 这是一个可持续更新的综述仓库，聚焦 **LLM 多智能体通信、协作、鲁棒性与群体进化**，目标是支撑“高效、低成本、可自进化的多智能体协作系统”研究。
 
-- 论文条目: **108**
+- 论文条目: **109**
 - GitHub 项目/系统条目: **79**
 - 技术文档/博客/工程复盘: **47**
 - 非 GitHub 项目/基准参考: **4**
@@ -60,7 +60,7 @@
 
 | 主来源 | 论文数 |
 | --- | ---: |
-| arxiv | 67 |
+| arxiv | 68 |
 | openreview | 16 |
 | acl | 10 |
 | neurips | 4 |
@@ -203,6 +203,7 @@
 | [Evolutionary Generation of Multi-Agent Systems](https://arxiv.org/abs/2602.06511) | 2026 | arxiv | evomas, configuration-space, evolutionary-generation | 对工程落地尤其重要，因为配置空间进化比任意代码进化更可控。 |
 | [Evolve as a Team: Collaborative Self-Evolution for LLM-based Multi-Agent Systems](https://arxiv.org/abs/2605.29790) | 2026 | arxiv | team-evolution, collaborative-self-evolution, post-task-communication | 最贴合“多 agent 之间互相影响的复杂反馈链路”的研究问题。 |
 | [Swarm Skills: A Portable, Self-Evolving Multi-Agent System Specification](https://arxiv.org/abs/2605.10052) | 2026 | arxiv | swarm-skills, portable-specification, self-evolving | 对“通用协作框架、可迁移到其他智能体产品线”非常贴合。 |
+| [Who Remembers What? Multi-Granularity Memory Extraction for Multi-User, Multi-Agent Interaction](https://arxiv.org/abs/2611.10439) | 2026 | arxiv | mixua, shared-memory, experience-sharing, multi-user, privacy | 把经验共享扩展到多用户、多 agent 场景，可为团队级经验沉淀补充“哪条经验该让谁看到”的作用域划分与隐私边界设计。 |
 
 ### Evaluation & Benchmarks
 
